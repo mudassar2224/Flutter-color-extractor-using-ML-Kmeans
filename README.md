@@ -97,6 +97,12 @@ flutter run
 
 Upload any image → Get dominant color palette 🎨
 
+![WhatsApp Image 2026-03-26 at 10 10 33 PM (1)](https://github.com/user-attachments/assets/e2e31ac5-57fd-4619-bea7-e24ec0709201)
+![WhatsApp Image 2026-03-26 at 10 10 34 PM](https://github.com/user-attachments/assets/02d6b942-af33-451d-bf5a-cb5f365299df)
+![WhatsApp Image 2026-03-26 at 10 10 34 PM (1)](https://github.com/user-attachments/assets/04d64edd-6a4f-43eb-8909-63b12ad0a3ff)
+![WhatsApp Image 2026-03-26 at 10 10 34 PM (2)](https://github.com/user-attachments/assets/7bd19379-0fe6-4381-bce1-701bd85246b3)
+![WhatsApp Image 2026-03-26 at 10 10 33 PM](https://github.com/user-attachments/assets/9267a36d-20b3-4e07-a6a7-7b2b5b616708)
+
 ---
 
 ## 💡 Future Improvements
